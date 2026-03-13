@@ -1,0 +1,18 @@
+Package: carelessonset
+Title: Estimating the Onset of Careless Responding
+Version: 0.1.0
+Authors@R: 
+    c(person(given = "John",
+           family = "Doe",
+           role = c("aut", "cre"),
+           email = "mfwelz@yahoo.com"))
+Author: John Doe [aut, cre]
+Maintainer: John Doe <mfwelz@yahoo.com>
+Description: Implements the methodology proposed in the working paper to estimate the onset of careless responding (or a lack thereof) on the respondent-level. As a building block, nonparametric methods for chanhepoint detection in univariate and multivariate time series are also implemented in fast and efficient C++ code. The package furthermore features methods for plotting and accessor functions to extract relevant results. 
+Depends: ggplot2, keras
+Imports: Rcpp (>= 1.0.10), stats, parallel, tensorflow, reticulate, rlang
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+LinkingTo: Rcpp, RcppEigen
+RoxygenNote: 7.3.3
